@@ -1,20 +1,20 @@
 {
-  "name": "casrel_datautils_huli",
-  "package": "casrel_datautils_huli",
-  "version": "1.0.0",
-  "title": "مكتبة casrel_datautils_huli — مكتبة casrel_datautils للغة APL للغة APL",
-  "description": "مكتبة casrel_datautils للغة APL. كلمات عربية للغة APL تلف حزمة casrel_datautils.",
-  "entry": "casrel_datautils_huli_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "casrel_datautils_huli"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "casrel_datautils_huli"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-casrel_datautils_huli"
+ "name": "casrel_datautils_huli",
+ "package": "casrel_datautils_huli",
+ "version": "1.0.0",
+ "title": "مكتبة casrel_datautils_huli للغة APL",
+ "description": "مكتبة casrel_datautils للغة APL. كلمات عربية للغة APL تلف حزمة casrel_datautils.",
+ "entry": "casrel_datautils_huli_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "casrel_datautils_huli"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "casrel_datautils_huli"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-casrel_datautils_huli"
 }
